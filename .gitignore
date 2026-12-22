@@ -1,0 +1,14 @@
+.env
+.venv/
+.chroma/
+__pycache__/
+*.pyc
+logs/
+.DS_Store
+Thumbs.db
+
+.env.*
+!.env.example
+.streamlit/secrets.toml
+evaluation/stage3_*.json
+!evaluation/stage3_20261221_234417_219394.json
